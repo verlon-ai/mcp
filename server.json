@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.verlon/mcp",
   "title": "Verlon AI MCP",
-  "description": "Inspect and manage Verlon AI gates, logs and models from any MCP client.",
+  "description": "Inspect and manage Verlon endpoints, logs and models from any MCP client.",
   "version": "0.8.0",
   "icons": [
     {
@@ -27,7 +27,7 @@
       "environmentVariables": [
         {
           "name": "VERLON_API_KEY",
-          "description": "Verlon API key (sk-vrln-...). Generate at https://verlon.ai/dashboard/settings/keys.",
+          "description": "Verlon API key (sk-vrln-...). Create one at https://verlon.ai/dashboard/keys.",
           "isRequired": true,
           "isSecret": true,
           "format": "string"
