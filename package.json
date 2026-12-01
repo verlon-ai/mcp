@@ -1,6 +1,6 @@
 {
   "name": "@verlon-ai/mcp",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "mcpName": "ai.verlon/mcp",
   "type": "module",
   "description": "MCP server for Verlon, which gives coding agents like Claude Code every model they need, picked for each task, and gives apps one key for every model. Agents inspect endpoints, logs and models as MCP tools; read-only by default, with write tools behind --enable-writes. Agent integration protocol: https://verlon.ai/AGENTS.md",
